@@ -16,11 +16,4 @@ document.querySelectorAll('.work').forEach(card => card.addEventListener('click'
   else alert('Замените временную ссылку data-video на ссылку реального видео.');
 }));
 
-document.querySelectorAll('.work video').forEach(video => {
-  const card = video.closest('.work');
-  card.addEventListener('mouseenter', () => video.play().catch(() => {}));
-  card.addEventListener('mouseleave', () => {
-    video.pause();
-    video.currentTime = 0;
-  });
-});
+document.querySelectorAll('.work video').forEach(video => video.play().catch(() => {}));
